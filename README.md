@@ -1,2 +1,3 @@
-# learning-kubernetes-headlamp
-Learning Kubernetes Headlamp
+# Learning Kubernetes Headlamp
+
+- [References](./REFERENCES.md)
